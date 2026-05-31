@@ -32,7 +32,7 @@ def send_otp():
     print(f"  OTP for {name} ({phone}): {otp}")
     print(f"{'='*40}\n")
 
-    return jsonify({"message": "OTP sent successfully", "phone": phone})
+    return jsonify({"message": "OTP sent successfully", "phone": phone, "otp": otp})
 
 
 # ── CITIZEN: Verify OTP ────────────────────────────────────────
